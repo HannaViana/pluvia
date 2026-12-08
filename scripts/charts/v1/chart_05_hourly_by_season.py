@@ -162,7 +162,7 @@ def main():
     
     print("\nCreating hourly distribution by season chart...")
     fig, season_stats = create_hourly_by_season_chart(ocorrencias)
-    
+
     print("\nSeasonal hourly statistics:")
     print("="*70)
     for season, stats in season_stats.items():

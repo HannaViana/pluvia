@@ -1,0 +1,149 @@
+shi_cd,shi_nm,id_estacao,weight
+2,Ilha de Paquetá,8,1.000000
+5,Micro bacia da Praia Grande,8,1.000000
+6,Micro bacia do Saco do Pinhão,8,1.000000
+7,Micro bacia do Saco do Valente,8,1.000000
+8,Micro bacia do Canal dos Bancários,8,1.000000
+9,Micro bacia do Galeão,8,0.804523
+9,Micro bacia do Galeão,9,0.195477
+10,Micro bacia da Praia da Guanabara,8,1.000000
+11,Micro bacia do Canal da Portuguesa,8,1.000000
+12,Micro bacia de Cocotá/Pitangueiras/Zumbi/Ribeira,8,1.000000
+13,Micro bacia do Rio Jequiá,8,1.000000
+14,Micro bacia da Praia de São Bento,8,1.000000
+15,Micro bacia do Jardim Guanabara,8,1.000000
+17,Ilha do Fundão,32,0.502188
+17,Ilha do Fundão,8,0.297733
+17,Ilha do Fundão,9,0.200080
+18,Sub bacia Secundária do Rio da Prata do Mendanha,29,0.850382
+18,Sub bacia Secundária do Rio da Prata do Mendanha,12,0.081590
+18,Sub bacia Secundária do Rio da Prata do Mendanha,26,0.068028
+19,Sub bacia Secundária do Rio Campinho,26,0.841499
+19,Sub bacia Secundária do Rio Campinho,22,0.129335
+19,Sub bacia Secundária do Rio Campinho,29,0.029167
+20,Sub bacia Secundária do Rio Cação Vermelho,22,0.748088
+20,Sub bacia Secundária do Rio Cação Vermelho,27,0.225226
+20,Sub bacia Secundária do Rio Cação Vermelho,26,0.026686
+21,Sub bacia do Rio Piraquê/Cabuçu,26,0.613681
+21,Sub bacia do Rio Piraquê/Cabuçu,20,0.188029
+21,Sub bacia do Rio Piraquê/Cabuçu,12,0.099938
+21,Sub bacia do Rio Piraquê/Cabuçu,25,0.039542
+21,Sub bacia do Rio Piraquê/Cabuçu,22,0.023033
+21,Sub bacia do Rio Piraquê/Cabuçu,29,0.019522
+21,Sub bacia do Rio Piraquê/Cabuçu,27,0.016254
+22,Sub bacia do Rio do Ponto,27,0.875189
+22,Sub bacia do Rio do Ponto,22,0.124631
+22,Sub bacia do Rio do Ponto,20,0.000180
+23,Sub bacia do Rio Portinho,25,0.719711
+23,Sub bacia do Rio Portinho,20,0.212153
+23,Sub bacia do Rio Portinho,26,0.068136
+24,Sub bacia do Rio Piracão,20,0.716124
+24,Sub bacia do Rio Piracão,25,0.283876
+25,Restinga de Marambaia,20,1.000000
+26,Sub bacia do Arroio Fundo/Rio Grande,14,0.421257
+26,Sub bacia do Arroio Fundo/Rio Grande,12,0.258448
+26,Sub bacia do Arroio Fundo/Rio Grande,18,0.186155
+26,Sub bacia do Arroio Fundo/Rio Grande,21,0.068821
+26,Sub bacia do Arroio Fundo/Rio Grande,19,0.060029
+26,Sub bacia do Arroio Fundo/Rio Grande,30,0.003126
+26,Sub bacia do Arroio Fundo/Rio Grande,13,0.002165
+27,Sub bacia do Rio do Anil,21,0.674945
+27,Sub bacia do Rio do Anil,18,0.264203
+27,Sub bacia do Rio do Anil,28,0.045134
+27,Sub bacia do Rio do Anil,7,0.015718
+28,Sub bacia do Rio Guerenguê,19,0.438116
+28,Sub bacia do Rio Guerenguê,18,0.414990
+28,Sub bacia do Rio Guerenguê,14,0.146894
+29,Sub bacia da Zona dos Canais,25,0.515187
+29,Sub bacia da Zona dos Canais,30,0.399322
+29,Sub bacia da Zona dos Canais,12,0.061737
+29,Sub bacia da Zona dos Canais,19,0.021224
+29,Sub bacia da Zona dos Canais,26,0.002530
+30,Sub bacia do Rio da Cachoeira,28,0.714149
+30,Sub bacia do Rio da Cachoeira,17,0.257560
+30,Sub bacia do Rio da Cachoeira,3,0.022981
+30,Sub bacia do Rio da Cachoeira,7,0.005310
+31,Sub bacia do Rio dos Passarinhos,19,0.930563
+31,Sub bacia do Rio dos Passarinhos,18,0.069437
+32,Sub bacia do Rio Camorim e Caçambé,19,0.755254
+32,Sub bacia do Rio Camorim e Caçambé,30,0.244746
+33,Sub bacia da Lagoa Rodrigo de Freitas,16,0.563807
+33,Sub bacia da Lagoa Rodrigo de Freitas,3,0.200462
+33,Sub bacia da Lagoa Rodrigo de Freitas,6,0.102923
+33,Sub bacia da Lagoa Rodrigo de Freitas,1,0.047838
+33,Sub bacia da Lagoa Rodrigo de Freitas,4,0.035085
+33,Sub bacia da Lagoa Rodrigo de Freitas,33,0.022760
+33,Sub bacia da Lagoa Rodrigo de Freitas,28,0.020260
+33,Sub bacia da Lagoa Rodrigo de Freitas,31,0.006865
+34,Micro bacia da Praia Vermelha,2,1.000000
+35,Sub bacia do Rio das Pedras,18,0.381385
+35,Sub bacia do Rio das Pedras,28,0.306449
+35,Sub bacia do Rio das Pedras,17,0.257160
+35,Sub bacia do Rio das Pedras,21,0.055005
+36,Micro bacia de Copacabana,6,0.574607
+36,Micro bacia de Copacabana,2,0.404192
+36,Micro bacia de Copacabana,31,0.021200
+37,Restinga da Barra,19,0.390376
+37,Restinga da Barra,30,0.382630
+37,Restinga da Barra,17,0.153501
+37,Restinga da Barra,25,0.066708
+37,Restinga da Barra,18,0.006785
+38,Micro bacia do Rio Muzema,17,1.000000
+39,Sub bacia de São Conrado,3,0.583021
+39,Sub bacia de São Conrado,17,0.275889
+39,Sub bacia de São Conrado,28,0.140155
+39,Sub bacia de São Conrado,1,0.000935
+40,Micro bacia do Vidigal,1,0.659457
+40,Micro bacia do Vidigal,3,0.340543
+41,Micro bacia do Rio da Barra,17,1.000000
+42,Sub bacia de Grumari,25,0.794729
+42,Sub bacia de Grumari,20,0.205271
+43,Micro bacia da Prainha,25,1.000000
+44,Micro bacia da Joatinga,17,1.000000
+45,Sub bacia dos Rios Acari/Pavuna/Meriti,24,0.251065
+45,Sub bacia dos Rios Acari/Pavuna/Meriti,11,0.224115
+45,Sub bacia dos Rios Acari/Pavuna/Meriti,12,0.210484
+45,Sub bacia dos Rios Acari/Pavuna/Meriti,10,0.167439
+45,Sub bacia dos Rios Acari/Pavuna/Meriti,14,0.109425
+45,Sub bacia dos Rios Acari/Pavuna/Meriti,13,0.022681
+45,Sub bacia dos Rios Acari/Pavuna/Meriti,9,0.014789
+45,Sub bacia dos Rios Acari/Pavuna/Meriti,21,0.000002
+46,Sub bacia do Rio Irajá/Canal da Penha,9,0.727017
+46,Sub bacia do Rio Irajá/Canal da Penha,11,0.153502
+46,Sub bacia do Rio Irajá/Canal da Penha,10,0.118878
+46,Sub bacia do Rio Irajá/Canal da Penha,13,0.000604
+47,Sub bacia do Rio Sarapuí,12,0.951005
+47,Sub bacia do Rio Sarapuí,29,0.048915
+47,Sub bacia do Rio Sarapuí,26,0.000079
+48,Sub bacia do Rio Ramos,9,0.913797
+48,Sub bacia do Rio Ramos,32,0.076052
+48,Sub bacia do Rio Ramos,23,0.010152
+49,Sub bacia do Canal do Cunha,23,0.311396
+49,Sub bacia do Canal do Cunha,32,0.210497
+49,Sub bacia do Canal do Cunha,13,0.208742
+49,Sub bacia do Canal do Cunha,7,0.113417
+49,Sub bacia do Canal do Cunha,9,0.070238
+49,Sub bacia do Canal do Cunha,21,0.052875
+49,Sub bacia do Canal do Cunha,10,0.032159
+49,Sub bacia do Canal do Cunha,15,0.000596
+49,Sub bacia do Canal do Cunha,33,0.000079
+50,Micro bacia do Centro,15,0.751300
+50,Micro bacia do Centro,5,0.173932
+50,Micro bacia do Centro,31,0.074768
+51,Sub bacia do Canal do Mangue,33,0.269034
+51,Sub bacia do Canal do Mangue,7,0.188338
+51,Sub bacia do Canal do Mangue,4,0.177633
+51,Sub bacia do Canal do Mangue,32,0.138160
+51,Sub bacia do Canal do Mangue,5,0.103318
+51,Sub bacia do Canal do Mangue,28,0.087400
+51,Sub bacia do Canal do Mangue,15,0.036117
+52,Sub bacia do Rio Carioca,31,0.451076
+52,Sub bacia do Rio Carioca,5,0.331819
+52,Sub bacia do Rio Carioca,4,0.217104
+53,Sub bacia de Botafogo,31,0.894830
+53,Sub bacia de Botafogo,2,0.102008
+53,Sub bacia de Botafogo,16,0.001839
+53,Sub bacia de Botafogo,4,0.001323
+54,Micro bacia da Urca,2,0.999995
+54,Micro bacia da Urca,31,0.000005
+55,Micro bacia da Praia de Fora,2,1.000000

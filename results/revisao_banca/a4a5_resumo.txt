@@ -1,0 +1,59 @@
+==============================================================================
+A4 — GRADE DE K AMPLIADA (todo o período, in-sample)
+==============================================================================
+Reprodução do ajuste original (grade K original): 380/380 combinações com mesmo K e n (100.0%).
+Sub-bacias com curva ajustada: 38 | combinações sub-bacia x duração: 380
+
+Distribuição do K ótimo (sub-bacia x duração):
+      grade_original  grade_ampliada
+k                                   
+0.30               0             109
+0.40               0              35
+0.50               0              24
+0.60             136              22
+0.70              31              17
+0.75              32              20
+0.80              40              18
+0.85              35              23
+0.90              25              12
+0.95              81              34
+0.99               0              66
+
+Na grade original, K = 0,60 (limite inferior) em 35.8% dos casos.
+Desses casos, com a grade ampliada o ótimo passa para K < 0,60 em 79.4%.
+Na grade ampliada, K no limite inferior (0,30) em 28.7% e no superior (0,99) em 17.4%.
+
+Casos com janela ótima n = 1: 45.3% (grade ampliada).
+Com n = 1, API = K·P(t−1): K apenas reescala o eixo e se confunde com b (o ajuste só "vê" o produto b·K). O K escolhido nesses casos não tem leitura física.
+
+Combinações em que mais de um K atinge o score máximo (empate exato): 51.6%
+Mediana do nº de valores de K (de 11) com score ≥ 95% do máximo: 8  → superfície de score plana em K.
+Amplitude mediana do score entre o melhor e o pior K: 0.008 (score máximo mediano: 0.092)
+
+Ganho in-sample de score (zona intermediária) por sub-bacia x duração:
+  grade original − K fixo 0,85: mediana 0.0012, > 0,005 em 17.1%
+  grade ampliada − grade original: mediana 0.0000, > 0,005 em 11.3%
+
+Estabilidade: K escolhido no período de calibração (2015–2021) igual ao do período completo em 33.3% das combinações (Spearman ρ = 0.46).
+
+==============================================================================
+A5 — VALIDAÇÃO TEMPORAL (calibra 2015-04 → 2021-12, testa 2022-01 → 2024-03)
+==============================================================================
+Combinações sub-bacia x duração com curva e ao menos 1 EA no teste: 330 (33 sub-bacias)
+EA no teste (soma): 3990 | dias no teste: 42440
+
+Métricas agregadas (soma das matrizes de confusão de todas as combinações):
+                  estrategia  POD_cal  FAR_cal  PPV_cal  score_cal  POD_teste  FAR_teste  PPV_teste  score_teste
+  Só limiar inferior (P5 EA)    0.938    0.752    0.137      0.032      0.926      0.794      0.108        0.021
+Só limiar superior (P99 ESA)    0.056    0.012    0.369      0.020      0.094      0.025      0.277        0.025
+                 K fixo 0,85    0.513    0.124    0.345      0.155      0.406      0.178      0.191        0.064
+            K grade original    0.520    0.123    0.349      0.159      0.401      0.180      0.188        0.062
+            K grade ampliada    0.515    0.118    0.355      0.161      0.400      0.175      0.192        0.063
+
+Melhor duração por sub-bacia escolhida na calibração (como na Tabela 3):
+      estrategia  n_subbacias  score_cal  score_teste  POD_teste  FAR_teste  PPV_teste  score_teste_mediana
+     K fixo 0,85           33      0.179        0.065      0.394      0.171      0.197                0.044
+K grade original           33      0.180        0.066      0.404      0.174      0.198                0.044
+K grade ampliada           33      0.183        0.066      0.404      0.174      0.198                0.044
+Score no teste, grade original − K 0,85: mediana +0.0000, melhora em 22%, piora em 25%, Wilcoxon p = 0.425
+Score no teste, grade ampliada − K 0,85: mediana +0.0000, melhora em 23%, piora em 27%, Wilcoxon p = 0.568

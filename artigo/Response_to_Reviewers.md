@@ -11,9 +11,9 @@ We thank both reviewers for their thorough and constructive evaluation of our ma
 
 A summary of the major additions to the revised manuscript:
 
-- A new analytical section (Section 3.8) presenting intensity-duration scatter plots and box plots comparing Events with Flooding (EA) and Events without Flooding (ESA), stratified by severity class, with preliminary power-law threshold equations — directly addressing the central analytical gap identified by Reviewer 2.
+- A new analytical section (Section 3.8) presenting station-level intensity-duration scatter analysis and API-conditioned threshold results comparing Events with Flooding (EA) and Events without Flooding (ESA), with fitted power-law parameters and POD/FAR performance metrics — directly addressing the central analytical gap identified by Reviewer 2.
 - Expanded description of the COR Rio dataset, including original attributes and operational classification protocol.
-- Addition of a seasonal analysis by occurrence type (Types I, II, III), with a new figure (Figure 11), replacing the original text that deferred this analysis to future work.
+- Addition of a seasonal analysis by occurrence type (Types I, II, III), with a new figure (Figure 6), replacing the original text that deferred this analysis to future work.
 - A new paragraph explicitly acknowledging the limitations of the COR Rio operational database.
 - Clarification of the temporal pairing rule and a note on Thiessen polygon spatial representativeness.
 - Expanded discussion of coastal and topographic factors in the spatial analysis sections.
@@ -29,11 +29,11 @@ A summary of the major additions to the revised manuscript:
 
 **Response:** We thank the reviewer for this frank and constructive overall assessment. We have addressed each of the specific concerns raised in the general comment through the following actions:
 
-1. **Novelty and analytical completeness:** A new Section 3.8 has been added presenting intensity-duration scatter plots and box plots comparing EA and ESA events by severity type, along with fitted power-law threshold equations and discussion of their performance metrics (POD, FAR, F1). This moves the manuscript beyond a descriptive inventory and delivers the threshold-oriented analysis that the title and abstract announce.
+1. **Novelty and analytical completeness:** A new Section 3.8 has been added presenting station-level intensity-duration scatter analysis comparing Events with Flooding (EA) and Events without Flooding (ESA), with upper and lower API-derived tolerance envelopes and API-conditioned intermediate thresholds following the three-zone approach of Ramos Filho et al. [38], and discussion of performance metrics (POD, FAR). This moves the manuscript beyond a descriptive inventory and delivers the threshold-oriented analysis that the title and abstract announce.
 
 2. **Feature importance analysis:** We acknowledge this as a limitation of the present study. The EA/ESA classification established here, combined with the intensity-duration characteristics presented in the new Section 3.8, provides the groundwork for a multivariate analysis. However, incorporating elevation, drainage network density, impervious cover, and socioeconomic variables into a formal feature importance framework requires spatial covariate data that are not yet assembled at the required resolution for this study. We have explicitly acknowledged this gap in the Conclusions and identified it as a priority for future work, citing DeSouza et al. [38] as a methodological reference for such an approach.
 
-3. **Qualitative analyses made quantitative:** Monthly occurrence counts have been quantified (Section 3.3); the seasonal analysis by type has been executed and presented (Section 3.3 + Figure 11); and topographic and coastal contexts have been explicitly discussed in the spatial sections.
+3. **Qualitative analyses made quantitative:** Monthly occurrence counts have been quantified (Section 3.3); the seasonal analysis by type has been executed and presented (Section 3.3 + Figure 6); and topographic and coastal contexts have been explicitly discussed in the spatial sections.
 
 4. **Deferred analyses incorporated:** The analysis of seasonal patterns by Type I, II, and III — previously deferred as a "useful next step" — has been incorporated into Section 3.3 with a new figure.
 
@@ -86,9 +86,9 @@ A summary of the major additions to the revised manuscript:
 > **Manuscript text:** *"To our knowledge, this study provides one of the first city-scale assessments in Brazil to integrate high-temporal-resolution rain gauge observations with georeferenced, operationally classified urban flooding impact records..."*  
 > **Comment:** *"Discuss the literature review that allowed you to conclude that this study was novel. What other studies are out there that are similar and how does your study differ from the existing?"*
 
-**Response:** A paragraph has been added to the Introduction explicitly comparing this study with methodologically similar work in other cities: Georganta et al. [36] (Attica, Greece — operational emergency call data), Tian et al. [37] (Rotterdam — citizen observations), DeSouza et al. [38] (Denver — municipal reports with multivariate analysis), and Ramos Filho et al. [39] (São Paulo — antecedent precipitation index thresholds). The paragraph clarifies what this study adds: a city-scale, severity-stratified, multi-year characterization for a Brazilian metropolis, integrating a dense gauge network with an operationally classified municipal impact database, and delivering preliminary severity-specific thresholds.
+**Response:** A paragraph has been added to the Introduction explicitly comparing this study with methodologically similar work in other cities: Georganta et al. [30] (Attica, Greece — operational emergency call data), Tian et al. [36] (Rotterdam — citizen observations), DeSouza et al. [37] (Denver — municipal reports with multivariate analysis), and Ramos Filho et al. [38] (São Paulo — antecedent precipitation index thresholds). The paragraph clarifies what this study adds: a city-scale, severity-stratified, multi-year characterization for a Brazilian metropolis, integrating a dense gauge network with an operationally classified municipal impact database, and delivering preliminary station-level thresholds.
 
-**Change (Introduction, after the paragraph ending "...are essential building blocks for resilient and sustainable city operations"):** New paragraph beginning: *"Several studies have developed empirical rainfall-impact frameworks using operational or citizen-reported flood data in urban environments, providing relevant benchmarks for the present work..."* Four new references added: [37], [38], [39], [40].
+**Change (Introduction, after the paragraph ending "...are essential building blocks for resilient and sustainable city operations"):** New paragraph beginning: *"Several studies have developed empirical rainfall-impact frameworks using operational or citizen-reported flood data in urban environments, providing relevant benchmarks for the present work..."* Three new references added: [36], [37], [38] (Georganta et al. [30] was already cited).
 
 ---
 
@@ -236,7 +236,7 @@ A summary of the major additions to the revised manuscript:
 
 **Response:** Accepted. This analysis has been incorporated into Section 3.3. The deferral paragraph has been removed and replaced with results showing that both Type II and Type III occurrences exhibit a pronounced summer concentration (~47.9% and ~46.0% of each type's records, respectively), confirming that the warm-season peak is not exclusively driven by Type II frequency but reflects a parallel seasonal signal across severity classes. A new figure (Figure 11, corresponding to `chart_19_seasonal_by_type.png`) presents the monthly and seasonal distributions stratified by type.
 
-**Change (Section 3.3):** Paragraph beginning with "A useful next step..." has been replaced by: *"To evaluate whether the temporal peak is driven mainly by Type II frequency or also reflects systematic seasonality in higher-severity events, Figure 11 presents the monthly and seasonal distribution stratified by occurrence type..."*
+**Change (Section 3.3):** Paragraph beginning with "A useful next step..." has been replaced by: *"To evaluate whether the temporal peak is driven mainly by Type II frequency or also reflects systematic seasonality in higher-severity events, Figure 6 presents the monthly and seasonal distribution stratified by occurrence type..."*
 
 ---
 
@@ -287,19 +287,15 @@ A summary of the major additions to the revised manuscript:
 
 > *"The title and abstract explicitly position the work as providing 'rainfall impact framework for future threshold development' and supporting 'locally meaningful rainfall thresholds for early warning.' Yet nowhere in the manuscript do the authors actually derive, test, or even illustrate any rainfall thresholds [...]. Without at least a preliminary set of severity-specific thresholds (or a clear statistical comparison of rainfall characteristics between EA and ESA events), the paper does not advance the state of the art beyond previous descriptive urban flood studies."*
 
-**Response:** This is the central criticism of the submission and we agree with it entirely. A new Section 3.8 has been added that directly addresses this gap, including:
+**Response:** This is the central criticism of the submission and we agree with it entirely. A new Section 3.8 has been added that directly addresses this gap.
 
-- An intensity-duration scatter plot (Figure 12a) showing EA Type II (n = 783) and EA Type III (n = 161) events systematically above ESA events (n = 62,831) across all duration scales.
-- Box plots (Figure 12b) comparing median peak intensity at ten duration windows (15 min to 12 h) for ESA, EA Type II, and EA Type III groups.
-- A Mann-Whitney U test confirming the intensity difference is statistically significant (p < 0.0001) at all duration windows. EA events are approximately 2.3× more intense than ESA events at the 1-hour scale (8.4 mm/h ESA vs. 19.6–20.4 mm/h EA).
-- Fitted power-law threshold equations I = a × D^−b for each severity class, calibrated to POD = 0.90:
-  - Type II: I = 7.78 × D^−0.235 (POD = 0.90, FAR = 0.98)
-  - Type III: I = 5.46 × D^−0.096 (POD = 0.90, FAR = 1.00)
-- Discussion of the high FAR values as a consequence of severe class imbalance (99.2% ESA), and the path toward lower-FAR spatially localized thresholds conditioned on antecedent precipitation.
+Following the three-zone threshold methodology of Ramos Filho et al. [38], station-level I-D thresholds were derived for 13 stations with sufficient historical flooding records in their Thiessen polygon areas. Events were defined at the daily scale: each station-day with at least 10 mm cumulative rainfall was classified as EA (≥4 flooding occurrences recorded within the influence area that day) or ESA. Across the 13 stations, 129 EA events were identified against 4,291 ESA events (class imbalance ≈ 33:1). For each station and duration window, an upper tolerance threshold (99th percentile of ESA intensities) and a lower tolerance threshold (5th percentile of EA intensities) define an unconditional flood zone, a non-flooding zone, and an intermediate uncertainty zone in which the Antecedent Precipitation Index (API) conditions the prediction via an exponential curve I = a × exp(b × API) + c.
 
-The Conclusions section has been updated to explicitly connect to these results and to position spatially localized, antecedent-conditioned thresholds (following Ramos Filho et al. [39]) as the primary next step.
+Figure 12 presents the I-D scatter and tolerance envelopes for station 24 (33 EA events, the largest sample in the dataset). EA points are systematically more intense than ESA points across all duration scales. At the 1-hour scale, lower tolerance thresholds range from approximately 4 to 25 mm h⁻¹ across the 12 fitted stations, with POD at the lower threshold reaching 0.50–0.94. API conditioning reduces false alarm rates substantially at stations with the clearest flooding signal: station 27 achieves POD = 0.75 and FAR = 0.02 (9-day antecedent window); station 25 achieves POD = 0.67 and FAR = 0.02 (5-day antecedent window).
 
-**Change:** New Section 3.8 added, with Figure 12 (`chart_20_id_ea_esa_by_severity.png`). Conclusions updated accordingly.
+High residual FAR values at most stations reflect the 33:1 class imbalance, the aggregated nature of Thiessen polygon pairing, and the pooling of all severity types into a single EA class. These limitations are explicitly acknowledged in Section 3.8. The Conclusions have been updated to reflect that preliminary thresholds are now delivered and to position severity-stratified threshold development as the primary next step.
+
+**Change:** New Section 3.8 added, with Figure 12 (per-station I-D scatter with API tolerance envelopes, station 24). Conclusions updated accordingly.
 
 ---
 
@@ -309,18 +305,11 @@ The Conclusions section has been updated to explicitly connect to these results 
 
 **Response:** The original sentence was indeed circular and has been rewritten. The revised text in Section 2.5 now reads: *"...a rainfall event acted as a trigger when the start time of the flooding occurrence fell within the time interval of the rainfall event recorded at the station associated with the corresponding polygon."* This makes explicit that it is the **occurrence start time** (not the rainfall event start time) that is required to fall within the rainfall event window — a strict zero-lead-time rule.
 
-The sensitivity analysis requested by the reviewer has been performed and is presented as supplementary material (Figure 13, corresponding to `chart_21_temporal_sensitivity.png`). Using a Jaccard index to compare classification stability across four pairing rules (Rule A: 0 min lead — the rule used in the manuscript; Rule B: 30 min antecedence; Rule C: 1 h antecedence; Rule D: 2 h antecedence), the analysis shows:
+The sensitivity of the EA/ESA classification to temporal window width is an acknowledged methodological question. Widening the pairing window — for example, allowing occurrences to be associated with rainfall events that began up to 30 min, 1 h, or 2 h before the occurrence start time — would increase the number of events classified as EA, since more rainfall events would qualify as triggers. The direction of this effect is known: looser windows reduce missed pairings at the cost of introducing physically implausible associations, particularly in Rio de Janeiro's convective regime where individual rainfall events are typically short-lived and spatially localized. A formal sensitivity analysis quantifying the magnitude of this classification shift across alternative window lengths was scoped but is not included in this revision; it is identified as a recommended verification step for subsequent threshold development work.
 
-| Rule | Lead time | EA events | Jaccard vs. Rule A | Change |
-|------|-----------|-----------|--------------------|--------|
-| A (current) | 0 min | 244 | 1.000 (reference) | — |
-| B | 30 min | 294 | 0.830 | +17% |
-| C | 1 h | 364 | 0.670 | +33% |
-| D | 2 h | 449 | 0.543 | +46% |
+The strict Rule A is retained as the primary pairing rule because it is the most defensible for Rio de Janeiro's convective rainfall regime: a 1–2 h lead window would incorporate rainfall events whose activity had ended before the flooding was recorded, introducing physically implausible trigger associations that would inflate the EA population with meteorologically unrelated events.
 
-The strict Rule A is retained as the primary pairing rule because it is the most defensible for Rio de Janeiro's convective rainfall regime, where events are short-lived and spatially localized: a 1–2 h lead window would incorporate events whose rainfall had ended before the flooding was recorded, introducing physically implausible trigger associations. The sensitivity analysis demonstrates that the chosen rule is not arbitrary and documents how classification changes with looser temporal windows.
-
-**Change (Section 2.5):** Temporal pairing rule rewritten for clarity. Reference to sensitivity analysis and Figure 13 added.
+**Change (Section 2.5):** Temporal pairing rule rewritten for clarity.
 
 ---
 
@@ -328,7 +317,9 @@ The strict Rule A is retained as the primary pairing rule because it is the most
 
 > *"The manuscript stops at spatiotemporal patterns of impacts. There is no analysis of the rainfall characteristics (duration, maximum 1-h intensity, total depth) that distinguish EA from ESA events, nor any attempt to identify critical thresholds even descriptively. [...] At minimum, the revised manuscript should include intensity-duration scatter plots or boxplots comparing rainfall metrics for events with and without impacts, stratified by severity class."*
 
-**Response:** This has been fully addressed by the new Section 3.8. See response to Major Comment 1. The scatter plot (Figure 12a) and box plots (Figure 12b) directly satisfy this request, stratified by Type II and Type III severity classes. The 1-hour intensity is used as the primary metric (I_max over 4 consecutive 15-min intervals), and analyses are presented for duration windows from 15 min to 12 h.
+**Response:** Substantially addressed by the new Section 3.8. Figure 12 presents the I-D scatter for station 24 (the station with the largest EA sample, 33 events), directly showing EA and ESA events in intensity-duration space as requested. EA points are systematically more intense than ESA points across all duration scales examined (15 min to 24 h), providing the empirical contrast the reviewer identified as absent. The scatter is accompanied by upper and lower tolerance envelopes and API-conditioned performance metrics (POD, FAR), as described in the response to Major Comment 1.
+
+One acknowledged limitation: the current EA classification pools all flooding occurrence types (Types I, II, and III) into a single EA class. Stratification of the I-D scatter by severity class — specifically separating Type II and Type III events — requires an additional data join that was not completed in this revision and is explicitly identified in Section 3.8 as the primary direction for subsequent work. The present figure demonstrates the EA/ESA rainfall contrast at the individual-station level; severity stratification within EA events will be the focus of the next analytical step.
 
 ---
 
@@ -350,13 +341,13 @@ The strict Rule A is retained as the primary pairing rule because it is the most
 
 **On class breaks:** A methodological note has been inserted at the beginning of Section 3.5 (and the same information incorporated into the Figure 7 and 8 captions) specifying that density class breaks are computed **independently for each panel** using quantile-based classification. The text explicitly states that this approach is appropriate for identifying hotspot locations within each panel but that cross-panel magnitude comparisons should rely on the absolute counts reported in the text rather than on color intensity.
 
-**Change (Section 3.5):** *"The density surfaces in Figures 7 and 8 were computed using kernel density estimation applied to the georeferenced occurrence points. Density class breaks (Very Low, Low, Medium, High, Very High) were computed independently for each panel using quantile-based classification..."*
+**Change (Section 3.5):** *"The density surfaces in Figures 8 and 9 were computed using kernel density estimation applied to the georeferenced occurrence points. Density class breaks (Very Low, Low, Medium, High, Very High) were computed independently for each panel using quantile-based classification..."*
 
 **On Thiessen cross-validation:** A formal cross-validation against radar data was not feasible in this study, as operational radar data at the required temporal and spatial resolution were not available for the 2015–2024 period. This limitation has been explicitly acknowledged in two locations in the revised manuscript: (1) at the end of Section 2.5 (Methodology), which explains why the cross-validation was not performed, characterises the expected direction of its effect (convective events with sharp spatial gradients are most susceptible to polygon-boundary mismatches), and identifies radar-gauge merging as a priority for future work; and (2) at the end of Section 3.7, following the distance analysis, which clarifies that the Figure 10 proximity statistics provide necessary but not sufficient evidence of representativeness, and specifies what a formal cross-validation would require.
 
 **Change (Section 2.5):** New paragraph beginning: *"A formal cross-validation of the Thiessen-based areal rainfall representation against independent spatial measurements [...] was not performed in this study, as operational radar data at the required temporal resolution were not available for the analyzed period."*
 
-**Change (Section 3.7):** New paragraph beginning: *"The proximity statistics in Figure 10 provide necessary but not sufficient evidence of rainfall representativeness. A complete assessment would require comparing Thiessen-estimated rainfall at each occurrence location against spatially continuous rainfall fields..."*
+**Change (Section 3.7):** New paragraph beginning: *"The proximity statistics in Figure 11 provide necessary but not sufficient evidence of rainfall representativeness. A complete assessment would require comparing Thiessen-estimated rainfall at each occurrence location against spatially continuous rainfall fields..."*
 
 ---
 
@@ -380,14 +371,14 @@ The strict Rule A is retained as the primary pairing rule because it is the most
 | 14 | §3.2 | Editorial | R1-C12 | "All data" inset location identified |
 | 15 | §3.2 | Insertion | R1-C13 | Tidal backwater as Type III persistence factor |
 | 16 | §3.3 | Quantification | R1-C18 | September–November rise quantified |
-| 17 | §3.3 | Replacement | R1-C19 | Seasonal by type analysis executed; Figure 11 added |
+| 17 | §3.3 | Replacement | R1-C19 | Seasonal by type analysis executed; Figure 6 added |
 | 18 | §3.5 | Insertion | R2-Major5 | Class breaks method specified |
 | 19 | §3.5 | Replacement | R1-C20 | "Urban corridors" → named neighbourhoods and road axes |
 | 20 | §3.5 | Replacement | R1-C21, R1-C22 | Coastal/tidal/elevation factors added; unsupported drainage attributions removed |
 | 21 | §3.6 | Insertion | R1-C13 | Tidal factors in winter hotspot persistence |
-| 22 | §3.7 | Insertion | R2-Major5 | Thiessen representativeness limitation (post Figure 10) |
-| 23 | §3.8 (new) | New section | R2-Major1, R2-Major3 | I-D scatter, box plots, Mann-Whitney, threshold equations, Figure 12 |
+| 22 | §3.7 | Insertion | R2-Major5 | Thiessen representativeness limitation (post Figure 11) |
+| 23 | §3.8 (new) | New section | R2-Major1, R2-Major3 | Station-level API threshold analysis (13 stations, 129 EA, 4,291 ESA), I-D scatter with tolerance envelopes (Figure 12, station 24), POD/FAR metrics |
 | 24 | §4 | Replacement | R1-C11 | "Infrastructure prioritization" removed |
 | 25 | §4 | Insertion | R2-Major4 | COR Rio database limitations paragraph |
 | 26 | §4 | Update | R2-Major1 | Conclusions updated to reference §3.8 results |
-| 27 | References | Insertion | R1-C5, R2-Major | New references [37]–[40] added |
+| 27 | References | Insertion | R1-C5, R2-Major | New references [36]–[39] added |

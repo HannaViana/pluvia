@@ -131,7 +131,7 @@ def main():
     
     print("\nCreating temporal patterns chart...")
     fig, monthly_stats, season_counts, chi2, p_value = create_temporal_patterns_chart(ocorrencias)
-    
+
     print("\nMonthly statistics:")
     print(monthly_stats[['month_name', 'mean', 'std', 'ci_lower', 'ci_upper']])
     print("\nSeasonal distribution:")

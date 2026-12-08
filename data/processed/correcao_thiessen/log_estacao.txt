@@ -1,0 +1,71 @@
+4,346 ocorrências associadas a polígonos
+chuva: 4,101,773 registros
+salvo data\processed\correcao_thiessen\estacao_validacao_gpkg_antigo\api_analysis_events.csv: 4,421 linhas | EA=129 ESA=4292
+id_estacao
+4      4
+7      8
+9      4
+12     7
+21     8
+22     6
+24    33
+25     6
+27     4
+28     9
+31    17
+32    22
+33     1
+4,346 ocorrências associadas a polígonos
+chuva: 4,101,773 registros
+salvo data\processed\correcao_thiessen\estacao_13\api_analysis_events.csv: 4,421 linhas | EA=113 ESA=4308
+id_estacao
+4      5
+7      2
+9     15
+12     9
+21     0
+22     1
+24     4
+25     1
+27     1
+28     0
+31    25
+32    44
+33     6
+4,346 ocorrências associadas a polígonos
+chuva: 10,410,561 registros
+salvo data\processed\correcao_thiessen\estacao_33\api_analysis_events.csv: 10,754 linhas | EA=258 ESA=10496
+id_estacao
+1      0
+2      1
+3      5
+4      5
+5      0
+6      9
+7      2
+8     20
+9     15
+10     7
+11     7
+12     9
+13     1
+14     9
+15    18
+16    25
+17    22
+18     4
+19     2
+20     0
+21     0
+22     1
+23     6
+24     4
+25     1
+26     6
+27     1
+28     0
+29     2
+30     1
+31    25
+32    44
+33     6

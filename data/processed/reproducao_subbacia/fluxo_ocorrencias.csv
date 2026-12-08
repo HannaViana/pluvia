@@ -1,0 +1,11 @@
+etapa,n
+Banco bruto COR-Rio,87620
+"Tipos de inundação (bolsão, alagamento, enchente, combinados)",4683
+... com coordenadas válidas,4350
+... dentro de sub-bacias com cobertura pluviométrica,4329
+... em sub-bacia-dias com chuva >= 10 mm (entram na análise),3195
+... em sub-bacia-dias com chuva < 10 mm ou sem dado (descartadas),1134
+Sub-bacia-dias com chuva >= 10 mm,16322
+... EA com >= 1 ocorrência,1395
+... EA com >= 4 ocorrências,235
+Sub-bacias com pelo menos 1 dia avaliado,51

@@ -1,0 +1,34 @@
+﻿n_poligono,pluviometro_dentro_do_poligono,chuva_usada_de,distancia_km
+1,Sepetiba,Vidigal,49.1
+2,Guaratiba,Urca,45.1
+3,Santa cruz,Rocinha,45.9
+4,Campo grande,Tijuca,35.0
+5,Av brasil mendanha,Santa teresa,36.3
+6,Grota funda,Copacabana,34.2
+7,Bangu,Grajau,20.9
+8,Recreio,Ilha do governador,31.8
+9,Anchieta,Penha,13.3
+10,Riocentro,Madureira,12.7
+11,Barrinha,Iraja,20.5
+12,Madureira,Bangu,13.0
+13,Tanque,Piedade,6.1
+14,Grajau jacarepagua,Tanque,5.2
+15,Cidade de deus,Saude,18.8
+16,Iraja,Jardim botanico,19.9
+17,Piedade,Barrinha,13.0
+18,Ilha do governador,Cidade de deus,21.1
+19,Grande meier,Riocentro,15.1
+20,Alto da boa vista,Guaratiba,33.8
+21,Penha,Grajau jacarepagua,9.9
+22,Rocinha,Santa cruz,45.9
+23,Grajau,Grande meier,3.7
+24,Sao cristovao,Anchieta,20.2
+25,Tijuca muda,Grota funda,29.9
+26,Vidigal,Campo grande,35.1
+27,Tijuca,Sepetiba,50.4
+28,Copacabana,Alto da boa vista,9.4
+29,Jardim botanico,Av brasil mendanha,35.0
+30,Santa teresa,Recreio,26.5
+31,Saude,Laranjeiras,4.9
+32,Laranjeiras,Sao cristovao,6.0
+33,Urca,Tijuca muda,8.3
