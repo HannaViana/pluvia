@@ -1,0 +1,98 @@
+================================================================================
+API THRESHOLD FITTING
+================================================================================
+
+Loading events from data/processed/correcao_thiessen/estacao_33/api_analysis_events.csv...
+  Loaded 10,754 events
+  EA: 258
+  ESA: 10,496
+
+Fitting thresholds for 10 time-steps...
+
+────────────────────────────────────────────────────────────
+  Time-step: 1/6 h (I_15min)
+    Raw thresholds: upper=2353.60, lower=5.60
+    Tolerance thresholds: upper=100.00, lower=14.96
+    Best API: 10 days (a=13.31, b=-0.1142, c=48.59)
+    Full system POD=48.63%, FAR=9.40%, PPV=11.53%
+
+────────────────────────────────────────────────────────────
+  Time-step: 1/2 h (I_30min)
+    Raw thresholds: upper=2226.00, lower=5.20
+    Tolerance thresholds: upper=81.20, lower=11.94
+    Best API: 7 days (a=15.89, b=-0.1142, c=35.71)
+    Full system POD=49.61%, FAR=8.58%, PPV=12.71%
+
+────────────────────────────────────────────────────────────
+  Time-step: 1 h (I_1h)
+    Raw thresholds: upper=1701.40, lower=4.00
+    Tolerance thresholds: upper=58.00, lower=8.94
+    Best API: 7 days (a=7.70, b=-0.2705, c=26.23)
+    Full system POD=52.34%, FAR=8.27%, PPV=13.76%
+
+────────────────────────────────────────────────────────────
+  Time-step: 2 h (I_2h)
+    Raw thresholds: upper=1311.50, lower=2.80
+    Tolerance thresholds: upper=36.40, lower=5.99
+    Best API: 7 days (a=2.79, b=-0.1142, c=14.79)
+    Full system POD=60.16%, FAR=10.14%, PPV=13.01%
+
+────────────────────────────────────────────────────────────
+  Time-step: 3 h (I_3h)
+    Raw thresholds: upper=895.60, lower=2.47
+    Tolerance thresholds: upper=26.80, lower=4.53
+    Best API: 7 days (a=6.95, b=-0.1663, c=10.25)
+    Full system POD=58.98%, FAR=9.91%, PPV=13.04%
+
+────────────────────────────────────────────────────────────
+  Time-step: 6 h (I_6h)
+    Raw thresholds: upper=447.80, lower=1.27
+    Tolerance thresholds: upper=15.80, lower=2.40
+    Best API: 9 days (a=0.24, b=-0.0621, c=6.72)
+    Full system POD=58.82%, FAR=10.54%, PPV=12.33%
+
+────────────────────────────────────────────────────────────
+  Time-step: 8 h (I_8h)
+    Raw thresholds: upper=335.85, lower=0.97
+    Tolerance thresholds: upper=12.48, lower=1.99
+    Best API: 9 days (a=0.20, b=-0.0621, c=5.57)
+    Full system POD=55.29%, FAR=9.49%, PPV=12.79%
+
+────────────────────────────────────────────────────────────
+  Time-step: 10 h (I_10h)
+    Raw thresholds: upper=268.68, lower=0.78
+    Tolerance thresholds: upper=10.26, lower=1.62
+    Best API: 8 days (a=0.78, b=-0.2184, c=4.01)
+    Full system POD=62.35%, FAR=12.04%, PPV=11.52%
+
+────────────────────────────────────────────────────────────
+  Time-step: 12 h (I_12h)
+    Raw thresholds: upper=223.90, lower=0.65
+    Tolerance thresholds: upper=8.83, lower=1.39
+    Best API: 9 days (a=2.29, b=-0.1663, c=3.53)
+    Full system POD=54.90%, FAR=9.77%, PPV=12.40%
+
+────────────────────────────────────────────────────────────
+  Time-step: 24 h (I_24h)
+    Raw thresholds: upper=111.95, lower=0.42
+    Tolerance thresholds: upper=5.06, lower=0.75
+    Best API: 9 days (a=1.32, b=-0.1663, c=1.78)
+    Full system POD=59.61%, FAR=11.64%, PPV=11.91%
+
+================================================================================
+SAVING RESULTS
+================================================================================
+  Saved data/processed/correcao_thiessen/estacao_33/api_threshold_parameters.csv (10 time-steps)
+  Saved data/processed/correcao_thiessen/estacao_33/api_threshold_metrics.csv (100 rows)
+
+================================================================================
+SUMMARY
+================================================================================
+  Successfully fitted: 10/10 time-steps
+
+  Best overall: 10h x 8 days
+    I = 0.78 * exp(-0.2184 * API) + 4.01
+    POD=62.35%, FAR=12.04%, PPV=11.52%
+
+================================================================================
+

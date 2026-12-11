@@ -7,4 +7,449 @@ Loading events from data/processed/correcao_thiessen/estacao_33/api_analysis_eve
   EA: 258
   ESA: 10,496
   Stations: 33
-Stations:   0%|          | 0/33 [00:00<?, ?it/s]Stations:   9%|▉         | 3/33 [02:04<20:41, 41.37s/it]Stations:  12%|█▏        | 4/33 [04:08<32:53, 68.06s/it]Stations:  18%|█▊        | 6/33 [06:24<30:41, 68.21s/it]Stations:  21%|██        | 7/33 [06:25<22:01, 50.84s/it]Stations:  24%|██▍       | 8/33 [08:35<30:02, 72.09s/it]Stations:  27%|██▋       | 9/33 [10:45<35:15, 88.13s/it]Stations:  30%|███       | 10/33 [12:50<37:43, 98.42s/it]Stations:  33%|███▎      | 11/33 [14:54<38:51, 105.99s/it]Stations:  36%|███▋      | 12/33 [17:06<39:44, 113.56s/it]Stations:  42%|████▏     | 14/33 [19:12<28:41, 90.60s/it] Stations:  45%|████▌     | 15/33 [21:19<29:50, 99.46s/it]Stations:  48%|████▊     | 16/33 [23:30<30:31, 107.72s/it]Stations:  52%|█████▏    | 17/33 [25:37<30:03, 112.74s/it]
+Stations:   0%|          | 0/33 [00:00<?, ?it/s]Stations:   9%|▉         | 3/33 [02:04<20:41, 41.37s/it]Stations:  12%|█▏        | 4/33 [04:08<32:53, 68.06s/it]Stations:  18%|█▊        | 6/33 [06:24<30:41, 68.21s/it]Stations:  21%|██        | 7/33 [06:25<22:01, 50.84s/it]Stations:  24%|██▍       | 8/33 [08:35<30:02, 72.09s/it]Stations:  27%|██▋       | 9/33 [10:45<35:15, 88.13s/it]Stations:  30%|███       | 10/33 [12:50<37:43, 98.42s/it]Stations:  33%|███▎      | 11/33 [14:54<38:51, 105.99s/it]Stations:  36%|███▋      | 12/33 [17:06<39:44, 113.56s/it]Stations:  42%|████▏     | 14/33 [19:12<28:41, 90.60s/it] Stations:  45%|████▌     | 15/33 [21:19<29:50, 99.46s/it]Stations:  48%|████▊     | 16/33 [23:30<30:31, 107.72s/it]Stations:  52%|█████▏    | 17/33 [25:37<30:03, 112.74s/it]Stations:  55%|█████▍    | 18/33 [27:44<29:11, 116.77s/it]
+────────────────────────────────────────────────────────────
+  Station 1  (EA=0, ESA=326, total=326)
+    1/6h: no curve fitted
+    1/2h: no curve fitted
+    1h: no curve fitted
+    2h: no curve fitted
+    3h: no curve fitted
+    6h: no curve fitted
+    8h: no curve fitted
+    10h: no curve fitted
+    12h: no curve fitted
+    24h: no curve fitted
+
+────────────────────────────────────────────────────────────
+  Station 2  (EA=1, ESA=318, total=319)
+    1/6h: no curve fitted
+    1/2h: no curve fitted
+    1h: no curve fitted
+    2h: no curve fitted
+    3h: no curve fitted
+    6h: no curve fitted
+    8h: no curve fitted
+    10h: no curve fitted
+    12h: no curve fitted
+    24h: no curve fitted
+
+────────────────────────────────────────────────────────────
+  Station 3  (EA=5, ESA=404, total=409)
+    1/6h: a=11.76, b=-0.0621, c=81.33, days=1, POD=60.00%, FAR=1.49%
+    1/2h: a=19.09, b=-1.0000, c=61.91, days=1, POD=60.00%, FAR=1.49%
+    1h: a=21.84, b=-0.0100, c=35.32, days=1, POD=40.00%, FAR=1.24%
+    2h: a=10.52, b=-0.0100, c=23.02, days=1, POD=60.00%, FAR=1.24%
+    3h: a=7.25, b=-0.0100, c=18.35, days=9, POD=60.00%, FAR=1.53%
+    6h: a=5.23, b=-0.0621, c=12.30, days=8, POD=60.00%, FAR=1.78%
+    8h: a=5.64, b=-0.0100, c=9.07, days=1, POD=40.00%, FAR=1.24%
+    10h: a=28.34, b=-0.1142, c=8.54, days=8, POD=60.00%, FAR=2.29%
+    12h: a=9.04, b=-0.0621, c=7.41, days=9, POD=60.00%, FAR=2.04%
+    24h: a=4.93, b=-0.1142, c=4.59, days=8, POD=60.00%, FAR=1.59%
+
+────────────────────────────────────────────────────────────
+  Station 4  (EA=5, ESA=364, total=369)
+    1/6h: a=40.94, b=-0.0100, c=54.48, days=1, POD=20.00%, FAR=1.10%
+    1/2h: a=28.91, b=-0.0100, c=46.82, days=1, POD=20.00%, FAR=1.10%
+    1h: a=38.74, b=-0.5311, c=28.41, days=1, POD=60.00%, FAR=2.75%
+    2h: a=11.89, b=-0.0621, c=24.23, days=5, POD=40.00%, FAR=0.84%
+    3h: a=21.19, b=-0.3226, c=13.14, days=1, POD=60.00%, FAR=3.02%
+    6h: a=6.49, b=-0.0100, c=11.24, days=1, POD=20.00%, FAR=1.10%
+    8h: a=5.16, b=-0.3747, c=7.45, days=1, POD=60.00%, FAR=3.02%
+    10h: a=5.92, b=-0.2705, c=5.68, days=1, POD=60.00%, FAR=3.02%
+    12h: a=20.88, b=-0.5832, c=4.99, days=1, POD=60.00%, FAR=3.57%
+    24h: a=1.56, b=-0.0621, c=3.42, days=5, POD=60.00%, FAR=2.38%
+
+────────────────────────────────────────────────────────────
+  Station 5  (EA=0, ESA=350, total=350)
+    1/6h: no curve fitted
+    1/2h: no curve fitted
+    1h: no curve fitted
+    2h: no curve fitted
+    3h: no curve fitted
+    6h: no curve fitted
+    8h: no curve fitted
+    10h: no curve fitted
+    12h: no curve fitted
+    24h: no curve fitted
+
+────────────────────────────────────────────────────────────
+  Station 6  (EA=9, ESA=285, total=294)
+    1/6h: a=40.18, b=-0.4268, c=48.53, days=1, POD=44.44%, FAR=2.11%
+    1/2h: a=44.97, b=-0.2184, c=35.00, days=1, POD=44.44%, FAR=1.75%
+    1h: a=11.98, b=-1.0000, c=26.01, days=5, POD=66.67%, FAR=4.29%
+    2h: a=12.89, b=-1.0000, c=15.55, days=5, POD=66.67%, FAR=6.07%
+    3h: a=5.06, b=-1.0000, c=12.66, days=5, POD=66.67%, FAR=6.43%
+    6h: a=3.33, b=-1.0000, c=7.03, days=5, POD=66.67%, FAR=7.50%
+    8h: a=2.55, b=-0.4268, c=5.36, days=5, POD=66.67%, FAR=7.50%
+    10h: a=2.51, b=-0.7916, c=3.16, days=1, POD=77.78%, FAR=10.18%
+    12h: a=2.09, b=-0.7916, c=2.64, days=1, POD=77.78%, FAR=10.53%
+    24h: a=2.05, b=-0.6353, c=1.87, days=7, POD=66.67%, FAR=9.09%
+
+────────────────────────────────────────────────────────────
+  Station 7  (EA=2, ESA=316, total=318)
+    1/6h: no curve fitted
+    1/2h: no curve fitted
+    1h: no curve fitted
+    2h: no curve fitted
+    3h: no curve fitted
+    6h: no curve fitted
+    8h: no curve fitted
+    10h: no curve fitted
+    12h: no curve fitted
+    24h: no curve fitted
+
+────────────────────────────────────────────────────────────
+  Station 8  (EA=20, ESA=252, total=272)
+    1/6h: a=194.07, b=-0.4268, c=37.52, days=10, POD=65.00%, FAR=12.45%
+    1/2h: a=45.46, b=-0.0621, c=2.83, days=1, POD=65.00%, FAR=10.71%
+    1h: a=96.47, b=-0.6874, c=26.97, days=10, POD=50.00%, FAR=4.98%
+    2h: a=18.88, b=-0.0621, c=17.52, days=3, POD=30.00%, FAR=1.20%
+    3h: a=45.12, b=-0.0621, c=10.63, days=10, POD=35.00%, FAR=0.83%
+    6h: a=8.31, b=-0.1142, c=6.44, days=3, POD=50.00%, FAR=2.01%
+    8h: a=17.06, b=-0.0621, c=5.06, days=10, POD=45.00%, FAR=0.83%
+    10h: a=3.48, b=-0.0621, c=4.28, days=5, POD=50.00%, FAR=2.01%
+    12h: a=6.55, b=-0.2184, c=3.72, days=4, POD=55.00%, FAR=2.41%
+    24h: a=2.35, b=-0.1663, c=1.82, days=5, POD=55.00%, FAR=2.52%
+
+────────────────────────────────────────────────────────────
+  Station 9  (EA=15, ESA=247, total=262)
+    1/6h: a=39.02, b=-0.1142, c=31.66, days=1, POD=40.00%, FAR=4.86%
+    1/2h: a=24.13, b=-0.0621, c=24.58, days=1, POD=46.67%, FAR=4.45%
+    1h: a=7.90, b=-0.0621, c=25.62, days=7, POD=53.33%, FAR=6.81%
+    2h: a=12.83, b=-0.1142, c=13.06, days=10, POD=50.00%, FAR=5.98%
+    3h: a=7.61, b=-0.0621, c=10.19, days=6, POD=40.00%, FAR=3.78%
+    6h: a=10.07, b=-0.0621, c=3.56, days=7, POD=46.67%, FAR=5.11%
+    8h: a=9.42, b=-0.1142, c=3.10, days=6, POD=53.33%, FAR=7.14%
+    10h: a=6.07, b=-0.0621, c=2.02, days=6, POD=53.33%, FAR=7.14%
+    12h: a=8.44, b=-0.1663, c=2.53, days=6, POD=53.33%, FAR=7.14%
+    24h: a=4.25, b=-0.1663, c=1.32, days=6, POD=53.33%, FAR=8.44%
+
+────────────────────────────────────────────────────────────
+  Station 10  (EA=7, ESA=279, total=286)
+    1/6h: a=59.94, b=-0.0100, c=37.57, days=7, POD=14.29%, FAR=1.11%
+    1/2h: a=102.09, b=-0.3226, c=33.11, days=4, POD=57.14%, FAR=6.52%
+    1h: a=44.40, b=-0.0621, c=27.60, days=1, POD=14.29%, FAR=1.08%
+    2h: a=13.68, b=-0.1142, c=16.02, days=7, POD=57.14%, FAR=3.70%
+    3h: a=13.61, b=-0.0621, c=14.14, days=1, POD=28.57%, FAR=1.08%
+    6h: a=12.89, b=-0.0100, c=4.16, days=7, POD=28.57%, FAR=0.74%
+    8h: a=12.95, b=-0.0100, c=1.57, days=7, POD=28.57%, FAR=0.74%
+    10h: a=9.65, b=-0.0100, c=1.71, days=9, POD=28.57%, FAR=0.74%
+    12h: a=8.04, b=-0.0100, c=1.42, days=9, POD=28.57%, FAR=0.74%
+    24h: a=3.09, b=-0.0100, c=1.40, days=7, POD=28.57%, FAR=1.17%
+
+────────────────────────────────────────────────────────────
+  Station 11  (EA=7, ESA=284, total=291)
+    1/6h: a=36.21, b=-0.0100, c=44.36, days=7, POD=42.86%, FAR=2.20%
+    1/2h: a=22.60, b=-0.0621, c=44.60, days=4, POD=42.86%, FAR=2.87%
+    1h: a=38.79, b=-0.0100, c=0.00, days=10, POD=57.14%, FAR=5.54%
+    2h: a=31.27, b=-0.1142, c=12.83, days=9, POD=57.14%, FAR=4.80%
+    3h: a=8.03, b=-0.1142, c=10.77, days=6, POD=71.43%, FAR=5.45%
+    6h: a=19.93, b=-0.2705, c=6.04, days=4, POD=71.43%, FAR=5.02%
+    8h: a=10.04, b=-0.1663, c=4.41, days=1, POD=42.86%, FAR=2.11%
+    10h: a=12.01, b=-0.2705, c=3.64, days=4, POD=71.43%, FAR=5.38%
+Stations:  70%|██████▉   | 23/33 [29:46<09:12, 55.29s/it] Stations:  73%|███████▎  | 24/33 [30:59<08:43, 58.21s/it]Stations:  79%|███████▉  | 26/33 [33:05<06:57, 59.60s/it]Stations:  88%|████████▊ | 29/33 [33:05<02:22, 35.67s/it]Stations:  88%|████████▊ | 29/33 [33:24<02:22, 35.67s/it]Stations:  94%|█████████▍| 31/33 [35:11<01:26, 43.20s/it]Stations:  97%|█████████▋| 32/33 [37:22<00:57, 57.73s/it]Stations: 100%|██████████| 33/33 [39:24<00:00, 70.05s/it]Stations: 100%|██████████| 33/33 [39:24<00:00, 71.66s/it]
+    12h: a=4.80, b=-0.0621, c=2.08, days=1, POD=42.86%, FAR=2.11%
+    24h: a=4.93, b=-0.1142, c=1.57, days=6, POD=71.43%, FAR=3.10%
+
+────────────────────────────────────────────────────────────
+  Station 12  (EA=9, ESA=290, total=299)
+    1/6h: a=36.22, b=-0.1142, c=58.54, days=3, POD=55.56%, FAR=3.14%
+    1/2h: a=10.86, b=-0.1663, c=51.09, days=1, POD=66.67%, FAR=3.10%
+    1h: a=28.52, b=-0.0100, c=27.97, days=1, POD=44.44%, FAR=1.03%
+    2h: a=30.74, b=-0.0621, c=4.78, days=1, POD=66.67%, FAR=3.79%
+    3h: a=28.16, b=-0.1142, c=5.37, days=1, POD=66.67%, FAR=3.79%
+    6h: a=9.06, b=-0.0100, c=7.04, days=3, POD=55.56%, FAR=1.05%
+    8h: a=6.34, b=-0.0100, c=5.04, days=1, POD=55.56%, FAR=1.03%
+    10h: a=5.08, b=-0.0100, c=4.32, days=3, POD=55.56%, FAR=1.05%
+    12h: a=4.68, b=-0.0100, c=3.67, days=3, POD=55.56%, FAR=1.05%
+    24h: a=2.00, b=-0.0100, c=1.87, days=1, POD=55.56%, FAR=1.43%
+
+────────────────────────────────────────────────────────────
+  Station 13  (EA=1, ESA=275, total=276)
+    1/6h: no curve fitted
+    1/2h: no curve fitted
+    1h: no curve fitted
+    2h: no curve fitted
+    3h: no curve fitted
+    6h: no curve fitted
+    8h: no curve fitted
+    10h: no curve fitted
+    12h: no curve fitted
+    24h: no curve fitted
+
+────────────────────────────────────────────────────────────
+  Station 14  (EA=9, ESA=309, total=318)
+    1/6h: a=159.30, b=-0.1142, c=21.13, days=1, POD=44.44%, FAR=4.21%
+    1/2h: a=63.10, b=-0.2184, c=26.68, days=2, POD=55.56%, FAR=5.21%
+    1h: a=26.67, b=-0.0621, c=19.31, days=2, POD=55.56%, FAR=4.56%
+    2h: a=43.90, b=-0.0621, c=4.25, days=1, POD=44.44%, FAR=3.24%
+    3h: a=22.38, b=-0.0621, c=6.14, days=1, POD=44.44%, FAR=3.24%
+    6h: a=4.23, b=-0.0100, c=7.62, days=1, POD=22.22%, FAR=1.62%
+    8h: a=10.79, b=-0.0621, c=2.06, days=1, POD=44.44%, FAR=3.56%
+    10h: a=2.95, b=-0.0100, c=5.36, days=1, POD=22.22%, FAR=1.29%
+    12h: a=2.90, b=-0.0100, c=4.03, days=1, POD=22.22%, FAR=1.29%
+    24h: a=2.21, b=-0.0621, c=1.00, days=1, POD=66.67%, FAR=7.80%
+
+────────────────────────────────────────────────────────────
+  Station 15  (EA=18, ESA=261, total=279)
+    1/6h: a=28.76, b=-0.0621, c=45.07, days=10, POD=41.18%, FAR=8.37%
+    1/2h: a=31.75, b=-0.9479, c=34.88, days=9, POD=47.06%, FAR=10.36%
+    1h: a=7.83, b=-0.1142, c=19.33, days=1, POD=55.56%, FAR=11.11%
+    2h: a=6.08, b=-0.8437, c=11.53, days=1, POD=61.11%, FAR=9.96%
+    3h: a=5.78, b=-1.0000, c=10.25, days=1, POD=50.00%, FAR=5.75%
+    6h: a=1.62, b=-0.3747, c=5.49, days=2, POD=70.59%, FAR=7.31%
+    8h: a=1.71, b=-0.4789, c=4.05, days=2, POD=70.59%, FAR=9.23%
+    10h: a=1.76, b=-0.2184, c=2.99, days=2, POD=70.59%, FAR=9.62%
+    12h: a=0.54, b=-1.0000, c=3.59, days=6, POD=52.94%, FAR=5.91%
+    24h: a=0.29, b=-0.0100, c=1.77, days=2, POD=58.82%, FAR=6.88%
+
+────────────────────────────────────────────────────────────
+  Station 16  (EA=25, ESA=354, total=379)
+    1/6h: a=26.17, b=-0.0621, c=35.07, days=1, POD=48.00%, FAR=5.67%
+    1/2h: a=28.04, b=-0.0621, c=27.27, days=2, POD=52.00%, FAR=5.41%
+    1h: a=24.09, b=-0.1663, c=19.07, days=1, POD=52.00%, FAR=4.53%
+    2h: a=43.50, b=-0.2705, c=15.23, days=1, POD=48.00%, FAR=2.83%
+    3h: a=45.97, b=-0.3226, c=13.10, days=1, POD=44.00%, FAR=2.55%
+    6h: a=28.30, b=-0.2705, c=8.76, days=1, POD=44.00%, FAR=1.42%
+    8h: a=23.06, b=-0.2705, c=6.60, days=1, POD=48.00%, FAR=1.42%
+    10h: a=6.09, b=-0.1142, c=3.82, days=1, POD=64.00%, FAR=4.53%
+    12h: a=5.73, b=-0.1142, c=3.50, days=1, POD=64.00%, FAR=3.68%
+    24h: a=1.28, b=-0.0621, c=2.14, days=1, POD=68.00%, FAR=4.48%
+
+────────────────────────────────────────────────────────────
+  Station 17  (EA=22, ESA=342, total=364)
+    1/6h: a=47.79, b=-0.0621, c=34.21, days=7, POD=63.64%, FAR=4.85%
+    1/2h: a=49.73, b=-0.1663, c=29.39, days=8, POD=54.55%, FAR=5.78%
+    1h: a=72.91, b=-0.0621, c=8.32, days=1, POD=36.36%, FAR=2.93%
+    2h: a=26.70, b=-0.2705, c=13.89, days=5, POD=54.55%, FAR=6.23%
+    3h: a=5.03, b=-0.4268, c=13.15, days=3, POD=59.09%, FAR=5.64%
+    6h: a=5.52, b=-0.1142, c=6.47, days=5, POD=63.64%, FAR=5.64%
+    8h: a=4.68, b=-0.4268, c=6.12, days=3, POD=54.55%, FAR=4.75%
+    10h: a=7.76, b=-0.0621, c=3.37, days=3, POD=54.55%, FAR=4.75%
+    12h: a=7.09, b=-0.0100, c=1.60, days=1, POD=27.27%, FAR=1.17%
+    24h: a=2.74, b=-0.0100, c=1.43, days=1, POD=36.36%, FAR=1.84%
+
+────────────────────────────────────────────────────────────
+  Station 18  (EA=4, ESA=291, total=295)
+    1/6h: a=152.37, b=-0.1142, c=7.79, days=1, POD=50.00%, FAR=3.78%
+    1/2h: a=42.91, b=-0.1142, c=23.68, days=1, POD=50.00%, FAR=3.78%
+    1h: a=28.39, b=-0.3226, c=21.59, days=1, POD=50.00%, FAR=3.78%
+    2h: a=33.12, b=-0.3747, c=16.00, days=7, POD=75.00%, FAR=5.32%
+    3h: a=14.86, b=-0.2184, c=9.85, days=1, POD=50.00%, FAR=4.12%
+    6h: a=11.19, b=-0.2184, c=9.92, days=7, POD=50.00%, FAR=1.42%
+    8h: a=8.40, b=-0.2184, c=7.65, days=7, POD=50.00%, FAR=1.77%
+    10h: a=5.25, b=-0.1663, c=6.26, days=7, POD=50.00%, FAR=1.42%
+    12h: a=4.38, b=-0.1663, c=5.22, days=7, POD=50.00%, FAR=1.77%
+    24h: a=4.70, b=-0.1142, c=2.60, days=8, POD=50.00%, FAR=2.22%
+
+────────────────────────────────────────────────────────────
+  Station 19  (EA=2, ESA=326, total=328)
+    1/6h: no curve fitted
+    1/2h: no curve fitted
+    1h: no curve fitted
+    2h: no curve fitted
+    3h: no curve fitted
+    6h: no curve fitted
+    8h: no curve fitted
+    10h: no curve fitted
+    12h: no curve fitted
+    24h: no curve fitted
+
+────────────────────────────────────────────────────────────
+  Station 20  (EA=0, ESA=302, total=302)
+    1/6h: no curve fitted
+    1/2h: no curve fitted
+    1h: no curve fitted
+    2h: no curve fitted
+    3h: no curve fitted
+    6h: no curve fitted
+    8h: no curve fitted
+    10h: no curve fitted
+    12h: no curve fitted
+    24h: no curve fitted
+
+────────────────────────────────────────────────────────────
+  Station 21  (EA=0, ESA=343, total=343)
+    1/6h: no curve fitted
+    1/2h: no curve fitted
+    1h: no curve fitted
+    2h: no curve fitted
+    3h: no curve fitted
+    6h: no curve fitted
+    8h: no curve fitted
+    10h: no curve fitted
+    12h: no curve fitted
+    24h: no curve fitted
+
+────────────────────────────────────────────────────────────
+  Station 22  (EA=1, ESA=329, total=330)
+    1/6h: no curve fitted
+    1/2h: no curve fitted
+    1h: no curve fitted
+    2h: no curve fitted
+    3h: no curve fitted
+    6h: no curve fitted
+    8h: no curve fitted
+    10h: no curve fitted
+    12h: no curve fitted
+    24h: no curve fitted
+
+────────────────────────────────────────────────────────────
+  Station 23  (EA=6, ESA=288, total=294)
+    1/6h: a=55.73, b=-0.0621, c=63.52, days=1, POD=33.33%, FAR=1.04%
+    1/2h: a=57.80, b=-0.0100, c=40.41, days=7, POD=33.33%, FAR=1.44%
+    1h: a=153.96, b=-0.1663, c=29.89, days=4, POD=66.67%, FAR=2.46%
+    2h: a=12.64, b=-0.0621, c=23.46, days=5, POD=50.00%, FAR=1.76%
+    3h: a=15.96, b=-0.1663, c=15.85, days=4, POD=50.00%, FAR=2.11%
+    6h: a=18.27, b=-0.2705, c=8.55, days=4, POD=50.00%, FAR=2.11%
+    8h: a=15.86, b=-0.2705, c=6.39, days=4, POD=50.00%, FAR=2.11%
+    10h: a=12.08, b=-0.2705, c=5.14, days=4, POD=50.00%, FAR=2.11%
+    12h: a=7.21, b=-0.2184, c=4.23, days=4, POD=50.00%, FAR=2.11%
+    24h: a=6.15, b=-0.2705, c=1.88, days=8, POD=66.67%, FAR=6.04%
+
+────────────────────────────────────────────────────────────
+  Station 24  (EA=4, ESA=333, total=337)
+    1/6h: a=117.72, b=-0.1663, c=88.80, days=4, POD=50.00%, FAR=1.22%
+    1/2h: a=7.56, b=-0.2705, c=76.80, days=2, POD=50.00%, FAR=1.21%
+    1h: a=8.45, b=-1.0000, c=54.60, days=2, POD=50.00%, FAR=1.21%
+    2h: no curve fitted
+    3h: no curve fitted
+    6h: a=25.41, b=-0.1663, c=10.77, days=4, POD=75.00%, FAR=1.53%
+    8h: a=18.59, b=-0.1663, c=8.17, days=4, POD=75.00%, FAR=1.53%
+    10h: no curve fitted
+    12h: no curve fitted
+    24h: a=0.90, b=-0.0100, c=3.84, days=1, POD=50.00%, FAR=1.27%
+
+────────────────────────────────────────────────────────────
+  Station 25  (EA=1, ESA=387, total=388)
+    1/6h: no curve fitted
+    1/2h: no curve fitted
+    1h: no curve fitted
+    2h: no curve fitted
+    3h: no curve fitted
+    6h: no curve fitted
+    8h: no curve fitted
+    10h: no curve fitted
+    12h: no curve fitted
+    24h: no curve fitted
+
+────────────────────────────────────────────────────────────
+  Station 26  (EA=6, ESA=281, total=287)
+    1/6h: a=66.73, b=-0.1142, c=38.77, days=4, POD=66.67%, FAR=4.69%
+    1/2h: a=11.15, b=-0.3747, c=53.37, days=10, POD=66.67%, FAR=2.57%
+    1h: a=21.99, b=-0.3226, c=34.03, days=10, POD=66.67%, FAR=1.84%
+    2h: a=7.28, b=-0.4789, c=20.53, days=10, POD=83.33%, FAR=3.31%
+    3h: a=5.93, b=-0.3226, c=13.73, days=10, POD=83.33%, FAR=4.04%
+    6h: a=18.48, b=-0.5832, c=6.97, days=10, POD=83.33%, FAR=4.78%
+    8h: a=11.44, b=-0.5311, c=5.24, days=10, POD=83.33%, FAR=5.88%
+    10h: a=8.18, b=-0.4789, c=4.09, days=10, POD=83.33%, FAR=6.62%
+    12h: a=6.82, b=-0.4789, c=3.41, days=10, POD=83.33%, FAR=6.62%
+    24h: a=1.84, b=-0.4789, c=2.19, days=10, POD=83.33%, FAR=3.44%
+
+────────────────────────────────────────────────────────────
+  Station 27  (EA=1, ESA=261, total=262)
+    1/6h: no curve fitted
+    1/2h: no curve fitted
+    1h: no curve fitted
+    2h: no curve fitted
+    3h: no curve fitted
+    6h: no curve fitted
+    8h: no curve fitted
+    10h: no curve fitted
+    12h: no curve fitted
+    24h: no curve fitted
+
+────────────────────────────────────────────────────────────
+  Station 28  (EA=0, ESA=521, total=521)
+    1/6h: no curve fitted
+    1/2h: no curve fitted
+    1h: no curve fitted
+    2h: no curve fitted
+    3h: no curve fitted
+    6h: no curve fitted
+    8h: no curve fitted
+    10h: no curve fitted
+    12h: no curve fitted
+    24h: no curve fitted
+
+────────────────────────────────────────────────────────────
+  Station 29  (EA=2, ESA=324, total=326)
+    1/6h: no curve fitted
+    1/2h: no curve fitted
+    1h: no curve fitted
+    2h: no curve fitted
+    3h: no curve fitted
+    6h: no curve fitted
+    8h: no curve fitted
+    10h: no curve fitted
+    12h: no curve fitted
+    24h: no curve fitted
+
+────────────────────────────────────────────────────────────
+  Station 30  (EA=1, ESA=337, total=338)
+    1/6h: no curve fitted
+    1/2h: no curve fitted
+    1h: no curve fitted
+    2h: no curve fitted
+    3h: no curve fitted
+    6h: no curve fitted
+    8h: no curve fitted
+    10h: no curve fitted
+    12h: no curve fitted
+    24h: no curve fitted
+
+────────────────────────────────────────────────────────────
+  Station 31  (EA=25, ESA=321, total=346)
+    1/6h: a=10.84, b=-0.0100, c=29.69, days=1, POD=80.00%, FAR=9.06%
+    1/2h: a=32.05, b=-0.0100, c=9.85, days=4, POD=66.67%, FAR=5.05%
+    1h: a=16.99, b=-0.0100, c=13.23, days=1, POD=68.00%, FAR=2.50%
+    2h: a=9.88, b=-0.0100, c=9.97, days=1, POD=68.00%, FAR=1.56%
+    3h: a=6.48, b=-0.0100, c=7.78, days=1, POD=68.00%, FAR=2.50%
+    6h: a=1.05, b=-0.0100, c=6.69, days=1, POD=68.00%, FAR=3.75%
+    8h: a=0.81, b=-0.4268, c=4.76, days=1, POD=80.00%, FAR=5.62%
+    10h: a=0.27, b=-1.0000, c=4.29, days=2, POD=75.00%, FAR=5.96%
+    12h: a=0.22, b=-1.0000, c=3.61, days=5, POD=75.00%, FAR=6.62%
+    24h: a=0.12, b=-0.1663, c=1.83, days=7, POD=75.00%, FAR=9.80%
+
+────────────────────────────────────────────────────────────
+  Station 32  (EA=44, ESA=246, total=290)
+    1/6h: a=10.75, b=-0.2184, c=33.98, days=2, POD=63.64%, FAR=13.93%
+    1/2h: a=17.80, b=-0.1663, c=26.68, days=7, POD=61.36%, FAR=14.83%
+    1h: a=13.70, b=-0.0621, c=12.52, days=4, POD=63.64%, FAR=14.05%
+    2h: a=9.65, b=-0.0100, c=4.96, days=10, POD=56.82%, FAR=12.77%
+    3h: a=6.28, b=-0.0100, c=3.59, days=10, POD=59.09%, FAR=14.89%
+    6h: a=1.96, b=-1.0000, c=4.03, days=4, POD=70.45%, FAR=16.53%
+    8h: a=1.16, b=-0.8437, c=3.35, days=1, POD=61.36%, FAR=13.01%
+    10h: a=0.92, b=-0.8958, c=2.73, days=1, POD=61.36%, FAR=13.82%
+    12h: a=0.12, b=-0.8958, c=2.55, days=6, POD=61.36%, FAR=14.29%
+    24h: a=0.51, b=-0.1142, c=1.46, days=1, POD=47.73%, FAR=7.79%
+
+────────────────────────────────────────────────────────────
+  Station 33  (EA=6, ESA=350, total=356)
+    1/6h: a=45.26, b=-0.0100, c=36.24, days=1, POD=50.00%, FAR=3.43%
+    1/2h: a=83.58, b=-0.0100, c=22.18, days=1, POD=33.33%, FAR=1.14%
+    1h: a=18.95, b=-0.2184, c=44.15, days=5, POD=66.67%, FAR=2.02%
+    2h: a=11.45, b=-0.2184, c=20.53, days=4, POD=83.33%, FAR=3.18%
+    3h: a=8.98, b=-0.0621, c=16.62, days=1, POD=66.67%, FAR=2.00%
+    6h: a=2.72, b=-0.1663, c=12.24, days=5, POD=66.67%, FAR=1.73%
+    8h: a=3.63, b=-0.0100, c=7.79, days=10, POD=66.67%, FAR=1.79%
+    10h: a=1.72, b=-0.2184, c=7.88, days=1, POD=66.67%, FAR=2.00%
+    12h: a=1.44, b=-0.2184, c=6.57, days=1, POD=66.67%, FAR=2.00%
+    24h: a=1.23, b=-1.0000, c=4.17, days=1, POD=33.33%, FAR=1.20%
+
+================================================================================
+SAVING RESULTS
+================================================================================
+  Saved data/processed/correcao_thiessen/estacao_33/api_threshold_parameters_per_station.csv (330 rows)
+  Saved data/processed/correcao_thiessen/estacao_33/api_threshold_metrics_per_station.csv (1860 rows)
+
+================================================================================
+SUMMARY
+================================================================================
+  Fitted curves: 186/330 station x time-step combinations
+  Stations: 33
+  Time-steps: 10
+
+================================================================================
+
